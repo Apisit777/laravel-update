@@ -1,0 +1,14 @@
+{
+  "commands": {
+    "status": "Show current role and available roles",
+    "branch": "List roles available for current user",
+    "checkout": "Switch role"
+  },
+  "shortcuts": {
+    "openTerminal": "ctrl+`"
+  },
+  "defaults": {
+    "promptPrefix": "laravel ",
+    "welcomeMessage": "Laravel Control: type 'laravel status' or 'laravel branch'"
+  }
+}
